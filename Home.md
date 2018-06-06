@@ -8,4 +8,4 @@ Leverage large-scale genomic data to evaluate the suitability of cancer cell lin
 ### RNA-Seq
 1.  Pancreatic neuroendocrine tumors.  https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE73339
 2.  GEP-NET project, profiling gene expression of primary and metastatic neuroendocrine tumors for pancreas, small intestine and rectum. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98894 
-3.
+3. The prostate neuroendocrine lncRNA project. https://www.ncbi.nlm.nih.gov/Traces/study/?WebEnv=NCID_1_6997311_130.14.22.76_5555_1528292561_2752159510_0MetA0_S_HStore&query_key=8#
